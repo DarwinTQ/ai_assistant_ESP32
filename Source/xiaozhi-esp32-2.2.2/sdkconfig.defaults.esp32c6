@@ -1,0 +1,19 @@
+# Flash del ESP32-C6-DevKitC-1 (lo mas comun es 8MB).
+# Si tu modulo es de 4MB usa 4m.csv y CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y.
+# Si es de 16MB, vuelve a 16m_c3.csv y CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y.
+CONFIG_ESPTOOLPY_FLASHSIZE_8MB=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions/v2/8m.csv"
+CONFIG_ESPTOOLPY_FLASHMODE_QIO=y
+
+# Modelo de wake word (por si activas USE_ESP_WAKE_WORD desde menuconfig).
+# Por defecto el wake word queda DESACTIVADO en C6 (sin PSRAM): se habla
+# pulsando el boton BOOT (GPIO9). Es lo mas fiable para el primer arranque.
+CONFIG_SR_WN_WN9S_NIHAOXIAOZHI=y
+
+# --- Seleccion de placa (equivale a elegirla en menuconfig) ---
+CONFIG_BOARD_TYPE_ESP32C6_BUDDY=y
+# OLED: si ves rayas con SSD1306, tu panel es SH1106 (tipico en 1.3").
+CONFIG_OLED_SH1106_128X64=y
+
+# --- Idioma del asistente: Espanol ---
+CONFIG_LANGUAGE_ES_ES=y

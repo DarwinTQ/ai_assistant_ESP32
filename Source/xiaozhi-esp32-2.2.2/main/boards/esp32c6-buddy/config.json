@@ -1,0 +1,12 @@
+{
+    "target": "esp32c6",
+    "builds": [
+        {
+            "name": "esp32c6-buddy",
+            "sdkconfig_append": [
+                "CONFIG_BOARD_TYPE_ESP32C6_BUDDY=y",
+                "CONFIG_OLED_SSD1306_128X64=y"
+            ]
+        }
+    ]
+}
